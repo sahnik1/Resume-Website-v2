@@ -1,4 +1,4 @@
-# Logs
+# Logs - Need to be ignored
 logs
 *.log
 npm-debug.log*
